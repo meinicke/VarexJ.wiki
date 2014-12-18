@@ -1,9 +1,9 @@
-# JPF options:
+## JPF options:
 
 It is required to disable path search (e.g., BFS)! Set search class:  
 search.class=.search.RandomSearch
 
-# Variability-Aware options:
+## Variability-Aware options:
 
 set feature expression [SAT, BDD]
 factory=BDD
