@@ -6,16 +6,16 @@ import gov.nasa.jpf.annotation.Conditional;
 static FEATURE = true;
 __FEATURE is used as if it has both values true and false.
 
-`void method() {`
-  `int i = 2;`
-  `int k = 3;`
-  `if (FEATURE) {`
-    `k = k + i;`
-  `} else {`
-    `k = k - 1;`
-  `}`
-  `System.out.println(k);`
-`}`
+`void method() {
+  int i = 2;
+  int k = 3;
+  if (FEATURE) {
+    k = k + i;
+  } else {`
+    k = k - 1;
+  }
+  System.out.println(k);
+}`
 
 Output:
 <2> : !a
