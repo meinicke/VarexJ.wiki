@@ -13,7 +13,6 @@ The build process has to be run with JDK 7, JRE will not work.
 
 Configuration:
 
-======================================================================
 define global options with site.properties @ ../home/.jpf/site.properties
 content:
 
