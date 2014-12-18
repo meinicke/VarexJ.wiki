@@ -2,6 +2,8 @@
 
     import gov.nasa.jpf.annotation.Conditional;
 
+    ...
+
     @Conditional
     static FEATURE = true;
     
