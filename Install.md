@@ -17,6 +17,6 @@ Configuration:
 define global options with site.properties @ ../home/.jpf/site.properties
 content:
 
-	jpf-core=C:/Users/Loaner/workspace/jpf-core-vai (path to the project)
-	tc-home=${jpf-core}/lib
-	native_classpath = ${tc-home}/featureexprlib_2.10-0.3.4.jar;${tc-home}/scala-library-2.10.3.jar;${tc-home}/org.sat4j.core-2.3.1.jar
+jpf-core=C:/Users/Loaner/workspace/jpf-core-vai (path to the project)
+tc-home=${jpf-core}/lib
+native_classpath = ${tc-home}/featureexprlib_2.10-0.3.4.jar;${tc-home}/scala-library-2.10.3.jar;${tc-home}/org.sat4j.core-2.3.1.jar
