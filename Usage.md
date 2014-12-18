@@ -6,7 +6,7 @@ import gov.nasa.jpf.annotation.Conditional;
 static FEATURE = true;
 __FEATURE is used as if it has both values true and false.
 
-`void method() {
+void method() {
   int i = 2;
   int k = 3;
   if (FEATURE) {
@@ -15,10 +15,10 @@ __FEATURE is used as if it has both values true and false.
     k = k - 1;
   }
   System.out.println(k);
-}`
+}
 
 Output:
-<2> : !a
+\<2\> : !a
 <5> : a
 
 =====================================================================
