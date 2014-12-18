@@ -1,25 +1,24 @@
 ### Specify conditional boolean fields:
 
-import gov.nasa.jpf.annotation.Conditional;
+    import gov.nasa.jpf.annotation.Conditional;
 
-@Conditional
-static FEATURE = true;
-__FEATURE is used as if it has both values true and false.
-
-void method() {
-  int i = 2;
-  int k = 3;
-  if (FEATURE) {
-    k = k + i;
-  } else {`
-    k = k - 1;
-  }
-  System.out.println(k);
-}
-
-Output:\n
-\<2\> : !a\n
-\<5\> : a\n
+    @Conditional
+    static FEATURE = true;
+    
+    void method() {
+        int i = 2;
+        int k = 3;
+        if (FEATURE) {
+            k = k + i;
+        } else {
+            k = k - 1;
+        }
+        System.out.println(k);
+    }
+    ============================
+    Output:
+        <2> : !a
+        <5> : a
 
 =====================================================================
 
