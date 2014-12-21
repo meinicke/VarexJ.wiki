@@ -1,1 +1,2 @@
 * [[Home]]
+* [[Configure VarexJ]]
