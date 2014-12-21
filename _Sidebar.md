@@ -6,4 +6,4 @@
   * [[Conditional Values]]
   * [[Method Frame]]
   * [[Peer Methods]]
-    * [[Exceptions in Peer Methods]]
+    * [[Exceptions]]
