@@ -1,7 +1,8 @@
 ### JPF options:
 
-It is required to disable path search (e.g., BFS)! Set search class:  
-search.class=.search.RandomSearch
+It is required to disable path search (e.g., BFS)!
+
+Set search class: search.class=.search.RandomSearch
 
 ### Variability-Aware options:
 
