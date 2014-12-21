@@ -2,12 +2,16 @@ JDK 7 is required.
 
 ======================================================================
 
-Build:
+Build with Eclipse:
 
 Import the project into eclipse.
 
 If it does not build automatically, right-click on the build.xml \ run as \ Ant BUild
 The build process has to be run with JDK 7, JRE will not work.
+
+Build for IntelliJ:
+
+_TODO_
 
 ======================================================================
 
