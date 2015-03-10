@@ -2,6 +2,7 @@
 * [[Install]]
 * [[Configure VarexJ]]
 * [[Usage]]
+* [[Coverage-PlugIn]]
 * **Development**
   * [[Conditional Values]]
   * [[Method Frame]]
