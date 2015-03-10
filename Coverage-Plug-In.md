@@ -1,0 +1,1 @@
+![](https://github.com/meinicke/VarexJ/blob/master/CoveragePlugin/screenShots/Coverage.png)
