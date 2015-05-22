@@ -7,3 +7,5 @@ VarexJ currently supports two ways to represent conditional values, as tree and 
 **Map Choice**: here we have a direct mapping from a context to a concrete value. Thus, all concrete values are only contained once. 
 
 You should use tree choices if you expect only small interactions because the effort to calculate with the tree is much smaller than for the map choice. However, because map choices only contain each value only once, this implementation scales much better to higher interactions.
+
+**Usage** [TreeChoice, MapChoice]: +choice=TreeChoice
