@@ -1,7 +1,7 @@
 An eclipse plug-in to visualize feature interactions with VarexJ.
 
 Usage: additional command line parameter for VarexJ 
-   +interaction= [context, composedContext, local, stack]
+   +interaction= [context, composedContext, local, stack, interaction]
 
 Generates a file called coverage.xml
 
