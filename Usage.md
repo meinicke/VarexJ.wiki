@@ -21,6 +21,9 @@
     Output:
         <2> : !a
         <5> : a
+    ============================
+
+Do not use **final static** for conditional options, as such fields may be removed by compiler optimizations.
 
 =====================================================================
 
