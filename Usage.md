@@ -23,7 +23,8 @@
         <5> : a
     ============================
 
-Do not use **final static** for conditional options, as such fields may be removed by compiler optimizations.
+You can also annotate non static boolean fields. Thus, each object with this field creates a new feature.
+Do not use **final** for conditional options, as such fields may be removed by compiler optimizations.
 
 =====================================================================
 
