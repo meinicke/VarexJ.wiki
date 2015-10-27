@@ -8,3 +8,20 @@ Generates a file called coverage.xml
 This file is then used to create background colors:
 
 ![](https://github.com/meinicke/VarexJ/blob/master/CoveragePlugin/screenShots/Coverage.png)
+
+##Ideas behind current metrics
+
+###context
+What is the context the line is executed with?
+
+###composedContext
+In which contexts is the line executed?
+
+###local
+How do local variables interact in the method?
+
+###stack
+How do variables interact on the stack?
+
+###interaction
+How are interactions on date introduced?
