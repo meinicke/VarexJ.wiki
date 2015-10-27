@@ -24,4 +24,4 @@ How do local variables interact in the method?
 How do variables interact on the stack?
 
 ###interaction
-How are interactions on date introduced?
+How are interactions on data introduced?
