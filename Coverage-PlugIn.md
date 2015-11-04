@@ -25,3 +25,9 @@ How do variables interact on the stack?
 
 ###interaction
 How are interactions on data introduced?
+
+
+## Project Explorer
+The project explorer has highlighting as well to easily identify files with interactions.
+
+<img align="center" src="https://github.com/meinicke/VarexJ/wiki/images/coverageExplorer.PNG">
