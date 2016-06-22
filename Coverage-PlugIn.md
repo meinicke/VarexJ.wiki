@@ -7,7 +7,7 @@ Generates a file called coverage.xml
 
 This file is then used to create background colors:
 
-![](https://github.com/meinicke/VarexJ/blob/master/CoveragePlugin/screenShots/Coverage.png)
+![](https://github.com/meinicke/VarexJ/wiki/images/color.png)
 
 ##Ideas behind current metrics
 
